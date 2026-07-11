@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi 👋 I'm Shreyansh Kumar Pandey
 
-<!--
-**shreyanshisgoated12-coder/shreyanshisgoated12-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year Electrical Engineering Student at NIT Silchar
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🤖 Interested in Machine Learning & AI
+- 💻 Solving DSA problems daily
+- 🌱 Currently learning System Design and ML
+- 🔭 Building real-world AI projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- Python
+- C++
+- NumPy
+- Pandas
+- Scikit-Learn
+- Git & GitHub
+
+## 📌 Featured Projects
+- Gaussian Anomaly Detection
+- Bharat Biz Agent
+- Smart Crime Reporting System
+- Image Compression using K-Means
+
+## 📫 Connect with Me
+- LinkedIn: (your profile link)
+- Email: (your email)
