@@ -23,5 +23,5 @@
 - Image Compression using K-Means
 
 ## 📫 Connect with Me
-- LinkedIn: (your profile link)
-- Email: (your email)
+- LinkedIn: (https://www.linkedin.com/in/shreyansh-pandey-765537381/)
+- Email: (shreyanshkumarpandey@gmail.com)
