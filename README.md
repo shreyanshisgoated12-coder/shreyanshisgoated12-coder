@@ -1,4 +1,4 @@
-# Hi 👋 I'm Shreyansh Kumar Pandey
+# Hi 👋                                     I'm Shreyansh Kumar Pandey
 
 🎓 First-Year Electrical Engineering Student at NIT Silchar
 
