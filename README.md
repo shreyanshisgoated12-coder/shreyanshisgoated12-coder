@@ -1,6 +1,10 @@
-# Hi 👋                                     I'm Shreyansh Kumar Pandey
-
-🎓 First-Year Electrical Engineering Student at NIT Silchar
+<h1 align="center">Hi 👋, I'm Shreyansh</h1>
+<h3 align="center">
+Electrical Engineering Undergrad @ NIT Silchar
+</h3>
+<p align="center">
+Building Full-Stack Projects • Learning AI • Always Improving
+</p>
 
 ## 🚀 About Me
 - 🤖 Interested in Machine Learning & AI
